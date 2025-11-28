@@ -1,0 +1,12 @@
+{
+"editor.quickSuggestions": {
+  "comments": true,
+  "strings": true,
+  "other": true
+},
+"editor.suggestOnTriggerCharacters": true,
+"editor.inlineSuggest.enabled": true,
+"python.analysis.completeFunctionParens": true,
+"editor.suggest.preview": true
+
+}
